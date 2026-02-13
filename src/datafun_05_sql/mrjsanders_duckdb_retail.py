@@ -136,25 +136,25 @@ def main() -> None:
         # ----------------------------------------------------
         # STEP 1: CLEAN (optional, common practice during development)
         # ----------------------------------------------------
-        run_sql_script(con, SQL_DIR / "case_retail_clean.sql")
+        run_sql_script(con, SQL_DIR / "mrjsanders_clean.sql")
 
         # ----------------------------------------------------
         # STEP 2: BOOTSTRAP (create tables, load CSV data)
         # ----------------------------------------------------
-        run_sql_script(con, SQL_DIR / "case_retail_bootstrap.sql")
+        run_sql_script(con, SQL_DIR / "mrjsanders_bootstrap.sql")
 
         # ----------------------------------------------------
         # STEP 3: RUN BASIC QUERIES
         # ----------------------------------------------------
-        run_sql_query(con, SQL_DIR / "case_retail_query_store_count.sql")
-        run_sql_query(con, SQL_DIR / "case_retail_query_sales_count.sql")
-        run_sql_query(con, SQL_DIR / "case_retail_query_sales_aggregate.sql")
-        run_sql_query(con, SQL_DIR / "case_retail_query_sales_by_category.sql")
+        run_sql_query(con, SQL_DIR / "mrjsanders_query_store_count.sql")
+        run_sql_query(con, SQL_DIR / "mrjsanders_query_sales_count.sql")
+        run_sql_query(con, SQL_DIR / "mrjsanders_query_sales_aggregate.sql")
+        run_sql_query(con, SQL_DIR / "mrjsanders_query_sales_by_category.sql")
 
         # ----------------------------------------------------
         # STEP 4: RUN KPI QUERY (ACTION-DRIVEN)
         # ----------------------------------------------------
-        run_sql_query(con, SQL_DIR / "case_retail_query_kpi_revenue.sql")
+        run_sql_query(con, SQL_DIR / "mrjsanders_query_kpi_revenue.sql")
 
     finally:
         # Regardless of success or failure, always close the connection

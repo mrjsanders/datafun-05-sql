@@ -1,4 +1,4 @@
--- sql/duckdb/case_retail_clean.sql
+-- sql/duckdb/mrjsanders_clean.sql
 -- ============================================================
 -- PURPOSE
 -- ============================================================
@@ -11,7 +11,7 @@
 -- We always run all commands from the project root directory.
 --
 -- EXPECTED PROJECT PATHS (relative to repo root):
---   SQL:  sql/duckdb/case_retail_clean.sql
+--   SQL:  sql/duckdb/mrjsanders_clean.sql
 --   CSV:  data/retail/store.csv
 --   CSV:  data/retail/sale.csv
 --   DB:   artifacts/duckdb/retail.duckdb
