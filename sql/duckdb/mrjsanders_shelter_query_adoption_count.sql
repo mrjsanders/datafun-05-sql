@@ -14,5 +14,5 @@
 --   before analyzing monetary impact
 
 SELECT
-  COUNT(*) AS sale_count
-FROM sale;
+  COUNT(*) AS adoption_count
+FROM adoption;

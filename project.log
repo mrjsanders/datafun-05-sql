@@ -188,3 +188,714 @@
 2026-02-12 18:29:42 | INFO | P05 | S001, North Market, Duluth, North, 2, 165.0, 82.5
 2026-02-12 18:29:42 | INFO | P05 | S003, Central Plaza, Mankato, South, 1, 60.0, 60.0
 2026-02-12 18:29:42 | INFO | P05 | END main()
+2026-02-12 19:07:35 | INFO | P05 | === RUN START ===
+2026-02-12 19:07:35 | INFO | P05 | project=P05 Pipeline Example (DuckDB)
+2026-02-12 19:07:35 | INFO | P05 | repo_dir=datafun-05-sql
+2026-02-12 19:07:35 | INFO | P05 | python=3.14.2
+2026-02-12 19:07:36 | INFO | P05 | os=Windows 10
+2026-02-12 19:07:36 | INFO | P05 | shell=powershell
+2026-02-12 19:07:36 | INFO | P05 | cwd=.
+2026-02-12 19:07:36 | INFO | P05 | github_actions=False
+2026-02-12 19:07:36 | INFO | P05 | START main()
+2026-02-12 19:07:36 | INFO | P05 | ROOT_DIR: C:\repos\datafun-05-sql
+2026-02-12 19:07:36 | INFO | P05 | DATA_DIR: C:\repos\datafun-05-sql\data\retail
+2026-02-12 19:07:36 | INFO | P05 | SQL_DIR: C:\repos\datafun-05-sql\sql\duckdb
+2026-02-12 19:07:36 | INFO | P05 | DB_PATH: C:\repos\datafun-05-sql\artifacts\duckdb\retail.duckdb
+2026-02-12 19:07:36 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_clean.sql
+2026-02-12 19:07:36 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_clean.sql
+2026-02-12 19:07:36 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_bootstrap.sql
+2026-02-12 19:07:36 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_bootstrap.sql
+2026-02-12 19:07:36 | INFO | P05 | 
+2026-02-12 19:07:36 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_query_store_count.sql
+2026-02-12 19:07:36 | INFO | P05 | ====================================
+2026-02-12 19:07:36 | INFO | P05 | mrjsanders_query_store_count.sql
+2026-02-12 19:07:36 | INFO | P05 | ====================================
+2026-02-12 19:07:36 | INFO | P05 | store_count
+2026-02-12 19:07:36 | INFO | P05 | 3
+2026-02-12 19:07:36 | INFO | P05 | 
+2026-02-12 19:07:36 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_query_sales_count.sql
+2026-02-12 19:07:36 | INFO | P05 | ====================================
+2026-02-12 19:07:36 | INFO | P05 | mrjsanders_query_sales_count.sql
+2026-02-12 19:07:36 | INFO | P05 | ====================================
+2026-02-12 19:07:36 | INFO | P05 | sale_count
+2026-02-12 19:07:36 | INFO | P05 | 5
+2026-02-12 19:07:36 | INFO | P05 | 
+2026-02-12 19:07:36 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_query_sales_aggregate.sql
+2026-02-12 19:07:36 | INFO | P05 | ====================================
+2026-02-12 19:07:36 | INFO | P05 | mrjsanders_query_sales_aggregate.sql
+2026-02-12 19:07:36 | INFO | P05 | ====================================
+2026-02-12 19:07:36 | INFO | P05 | sale_count, total_revenue, avg_sale_amount
+2026-02-12 19:07:36 | INFO | P05 | 5, 505.0, 101.0
+2026-02-12 19:07:36 | INFO | P05 | 
+2026-02-12 19:07:36 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_query_sales_by_category.sql
+2026-02-12 19:07:36 | INFO | P05 | ====================================
+2026-02-12 19:07:36 | INFO | P05 | mrjsanders_query_sales_by_category.sql
+2026-02-12 19:07:36 | INFO | P05 | ====================================
+2026-02-12 19:07:36 | INFO | P05 | product_category, sale_count, total_revenue, avg_sale_amount
+2026-02-12 19:07:36 | INFO | P05 | Outdoors, 1, 250.0, 250.0
+2026-02-12 19:07:36 | INFO | P05 | Clothing, 2, 180.0, 90.0
+2026-02-12 19:07:36 | INFO | P05 | Food, 2, 75.0, 37.5
+2026-02-12 19:07:36 | INFO | P05 | 
+2026-02-12 19:07:36 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_query_kpi_revenue.sql
+2026-02-12 19:07:36 | INFO | P05 | ====================================
+2026-02-12 19:07:36 | INFO | P05 | mrjsanders_query_kpi_revenue.sql
+2026-02-12 19:07:36 | INFO | P05 | ====================================
+2026-02-12 19:07:36 | INFO | P05 | store_id, store_name, city, region, sale_count, total_revenue, avg_sale_amount
+2026-02-12 19:07:36 | INFO | P05 | S002, Lakeside Shop, Ely, North, 2, 280.0, 140.0
+2026-02-12 19:07:36 | INFO | P05 | S001, North Market, Duluth, North, 2, 165.0, 82.5
+2026-02-12 19:07:36 | INFO | P05 | S003, Central Plaza, Mankato, South, 1, 60.0, 60.0
+2026-02-12 19:07:36 | INFO | P05 | END main()
+2026-02-12 19:55:30 | INFO | P05 | === RUN START ===
+2026-02-12 19:55:30 | INFO | P05 | project=P05 Pipeline Example (DuckDB)
+2026-02-12 19:55:30 | INFO | P05 | repo_dir=datafun-05-sql
+2026-02-12 19:55:30 | INFO | P05 | python=3.14.2
+2026-02-12 19:55:30 | INFO | P05 | os=Windows 10
+2026-02-12 19:55:30 | INFO | P05 | shell=powershell
+2026-02-12 19:55:30 | INFO | P05 | cwd=.
+2026-02-12 19:55:30 | INFO | P05 | github_actions=False
+2026-02-12 19:55:30 | INFO | P05 | START main()
+2026-02-12 19:55:30 | INFO | P05 | ROOT_DIR: C:\repos\datafun-05-sql
+2026-02-12 19:55:30 | INFO | P05 | DATA_DIR: C:\repos\datafun-05-sql\data\shelter
+2026-02-12 19:55:30 | INFO | P05 | SQL_DIR: C:\repos\datafun-05-sql\sql\duckdb
+2026-02-12 19:55:30 | INFO | P05 | DB_PATH: C:\repos\datafun-05-sql\artifacts\duckdb\shelter.duckdb
+2026-02-12 19:55:30 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 19:55:30 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 19:55:30 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 19:55:31 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 19:55:31 | INFO | P05 | 
+2026-02-12 19:55:31 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 20:06:18 | INFO | P05 | === RUN START ===
+2026-02-12 20:06:18 | INFO | P05 | project=P05 Pipeline Example (DuckDB)
+2026-02-12 20:06:18 | INFO | P05 | repo_dir=datafun-05-sql
+2026-02-12 20:06:18 | INFO | P05 | python=3.14.2
+2026-02-12 20:06:19 | INFO | P05 | os=Windows 10
+2026-02-12 20:06:19 | INFO | P05 | shell=powershell
+2026-02-12 20:06:19 | INFO | P05 | cwd=.
+2026-02-12 20:06:19 | INFO | P05 | github_actions=False
+2026-02-12 20:06:19 | INFO | P05 | START main()
+2026-02-12 20:06:19 | INFO | P05 | ROOT_DIR: C:\repos\datafun-05-sql
+2026-02-12 20:06:19 | INFO | P05 | DATA_DIR: C:\repos\datafun-05-sql\data\shelter
+2026-02-12 20:06:19 | INFO | P05 | SQL_DIR: C:\repos\datafun-05-sql\sql\duckdb
+2026-02-12 20:06:19 | INFO | P05 | DB_PATH: C:\repos\datafun-05-sql\artifacts\duckdb\shelter.duckdb
+2026-02-12 20:06:19 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 20:06:19 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 20:06:19 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 20:06:19 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 20:06:19 | INFO | P05 | 
+2026-02-12 20:06:19 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 20:06:19 | INFO | P05 | ====================================
+2026-02-12 20:06:19 | INFO | P05 | mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 20:06:19 | INFO | P05 | ====================================
+2026-02-12 20:06:19 | INFO | P05 | adoption_count
+2026-02-12 20:06:19 | INFO | P05 | 5
+2026-02-12 20:06:19 | INFO | P05 | 
+2026-02-12 20:06:19 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_count.sql
+2026-02-12 20:07:02 | INFO | P05 | === RUN START ===
+2026-02-12 20:07:02 | INFO | P05 | project=P05 Pipeline Example (DuckDB)
+2026-02-12 20:07:02 | INFO | P05 | repo_dir=datafun-05-sql
+2026-02-12 20:07:02 | INFO | P05 | python=3.14.2
+2026-02-12 20:07:02 | INFO | P05 | os=Windows 10
+2026-02-12 20:07:02 | INFO | P05 | shell=powershell
+2026-02-12 20:07:02 | INFO | P05 | cwd=.
+2026-02-12 20:07:02 | INFO | P05 | github_actions=False
+2026-02-12 20:07:02 | INFO | P05 | START main()
+2026-02-12 20:07:02 | INFO | P05 | ROOT_DIR: C:\repos\datafun-05-sql
+2026-02-12 20:07:02 | INFO | P05 | DATA_DIR: C:\repos\datafun-05-sql\data\shelter
+2026-02-12 20:07:02 | INFO | P05 | SQL_DIR: C:\repos\datafun-05-sql\sql\duckdb
+2026-02-12 20:07:02 | INFO | P05 | DB_PATH: C:\repos\datafun-05-sql\artifacts\duckdb\shelter.duckdb
+2026-02-12 20:07:02 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 20:07:02 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 20:07:02 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 20:07:02 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 20:07:02 | INFO | P05 | 
+2026-02-12 20:07:02 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 20:07:02 | INFO | P05 | ====================================
+2026-02-12 20:07:02 | INFO | P05 | mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 20:07:02 | INFO | P05 | ====================================
+2026-02-12 20:07:02 | INFO | P05 | adoption_count
+2026-02-12 20:07:02 | INFO | P05 | 5
+2026-02-12 20:07:02 | INFO | P05 | 
+2026-02-12 20:07:02 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_count.sql
+2026-02-12 20:08:37 | INFO | P05 | === RUN START ===
+2026-02-12 20:08:37 | INFO | P05 | project=P05 Pipeline Example (DuckDB)
+2026-02-12 20:08:37 | INFO | P05 | repo_dir=datafun-05-sql
+2026-02-12 20:08:37 | INFO | P05 | python=3.14.2
+2026-02-12 20:08:38 | INFO | P05 | os=Windows 10
+2026-02-12 20:08:38 | INFO | P05 | shell=powershell
+2026-02-12 20:08:38 | INFO | P05 | cwd=.
+2026-02-12 20:08:38 | INFO | P05 | github_actions=False
+2026-02-12 20:08:38 | INFO | P05 | START main()
+2026-02-12 20:08:38 | INFO | P05 | ROOT_DIR: C:\repos\datafun-05-sql
+2026-02-12 20:08:38 | INFO | P05 | DATA_DIR: C:\repos\datafun-05-sql\data\retail
+2026-02-12 20:08:38 | INFO | P05 | SQL_DIR: C:\repos\datafun-05-sql\sql\duckdb
+2026-02-12 20:08:38 | INFO | P05 | DB_PATH: C:\repos\datafun-05-sql\artifacts\duckdb\retail.duckdb
+2026-02-12 20:08:38 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_clean.sql
+2026-02-12 20:09:09 | INFO | P05 | === RUN START ===
+2026-02-12 20:09:09 | INFO | P05 | project=P05 Pipeline Example (DuckDB)
+2026-02-12 20:09:09 | INFO | P05 | repo_dir=datafun-05-sql
+2026-02-12 20:09:09 | INFO | P05 | python=3.14.2
+2026-02-12 20:09:09 | INFO | P05 | os=Windows 10
+2026-02-12 20:09:09 | INFO | P05 | shell=powershell
+2026-02-12 20:09:09 | INFO | P05 | cwd=.
+2026-02-12 20:09:09 | INFO | P05 | github_actions=False
+2026-02-12 20:09:09 | INFO | P05 | START main()
+2026-02-12 20:09:09 | INFO | P05 | ROOT_DIR: C:\repos\datafun-05-sql
+2026-02-12 20:09:09 | INFO | P05 | DATA_DIR: C:\repos\datafun-05-sql\data\shelter
+2026-02-12 20:09:09 | INFO | P05 | SQL_DIR: C:\repos\datafun-05-sql\sql\duckdb
+2026-02-12 20:09:09 | INFO | P05 | DB_PATH: C:\repos\datafun-05-sql\artifacts\duckdb\shelter.duckdb
+2026-02-12 20:09:09 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 20:09:09 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 20:09:09 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 20:09:09 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 20:09:09 | INFO | P05 | 
+2026-02-12 20:09:09 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 20:09:09 | INFO | P05 | ====================================
+2026-02-12 20:09:09 | INFO | P05 | mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 20:09:09 | INFO | P05 | ====================================
+2026-02-12 20:09:09 | INFO | P05 | adoption_count
+2026-02-12 20:09:09 | INFO | P05 | 5
+2026-02-12 20:09:09 | INFO | P05 | 
+2026-02-12 20:09:09 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_count.sql
+2026-02-12 20:09:27 | INFO | P05 | === RUN START ===
+2026-02-12 20:09:27 | INFO | P05 | project=P05 Pipeline Example (DuckDB)
+2026-02-12 20:09:27 | INFO | P05 | repo_dir=datafun-05-sql
+2026-02-12 20:09:27 | INFO | P05 | python=3.14.2
+2026-02-12 20:09:27 | INFO | P05 | os=Windows 10
+2026-02-12 20:09:27 | INFO | P05 | shell=powershell
+2026-02-12 20:09:27 | INFO | P05 | cwd=.
+2026-02-12 20:09:27 | INFO | P05 | github_actions=False
+2026-02-12 20:09:27 | INFO | P05 | START main()
+2026-02-12 20:09:27 | INFO | P05 | ROOT_DIR: C:\repos\datafun-05-sql
+2026-02-12 20:09:27 | INFO | P05 | DATA_DIR: C:\repos\datafun-05-sql\data\shelter
+2026-02-12 20:09:27 | INFO | P05 | SQL_DIR: C:\repos\datafun-05-sql\sql\duckdb
+2026-02-12 20:09:27 | INFO | P05 | DB_PATH: C:\repos\datafun-05-sql\artifacts\duckdb\shelter.duckdb
+2026-02-12 20:09:27 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 20:09:28 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 20:09:28 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 20:09:28 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 20:09:28 | INFO | P05 | 
+2026-02-12 20:09:28 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 20:09:28 | INFO | P05 | ====================================
+2026-02-12 20:09:28 | INFO | P05 | mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 20:09:28 | INFO | P05 | ====================================
+2026-02-12 20:09:28 | INFO | P05 | adoption_count
+2026-02-12 20:09:28 | INFO | P05 | 5
+2026-02-12 20:09:28 | INFO | P05 | 
+2026-02-12 20:09:28 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_count.sql
+2026-02-12 20:29:44 | INFO | P05 | === RUN START ===
+2026-02-12 20:29:44 | INFO | P05 | project=P05 Pipeline Example (DuckDB)
+2026-02-12 20:29:44 | INFO | P05 | repo_dir=datafun-05-sql
+2026-02-12 20:29:44 | INFO | P05 | python=3.14.2
+2026-02-12 20:29:45 | INFO | P05 | os=Windows 10
+2026-02-12 20:29:45 | INFO | P05 | shell=powershell
+2026-02-12 20:29:45 | INFO | P05 | cwd=.
+2026-02-12 20:29:45 | INFO | P05 | github_actions=False
+2026-02-12 20:29:45 | INFO | P05 | START main()
+2026-02-12 20:29:45 | INFO | P05 | ROOT_DIR: C:\repos\datafun-05-sql
+2026-02-12 20:29:45 | INFO | P05 | DATA_DIR: C:\repos\datafun-05-sql\data\shelter
+2026-02-12 20:29:45 | INFO | P05 | SQL_DIR: C:\repos\datafun-05-sql\sql\duckdb
+2026-02-12 20:29:45 | INFO | P05 | DB_PATH: C:\repos\datafun-05-sql\artifacts\duckdb\shelter.duckdb
+2026-02-12 20:29:45 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 20:29:45 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 20:29:45 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 20:29:46 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 20:29:46 | INFO | P05 | 
+2026-02-12 20:29:46 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 20:29:46 | INFO | P05 | ====================================
+2026-02-12 20:29:46 | INFO | P05 | mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 20:29:46 | INFO | P05 | ====================================
+2026-02-12 20:29:46 | INFO | P05 | adoption_count
+2026-02-12 20:29:46 | INFO | P05 | 5
+2026-02-12 20:29:46 | INFO | P05 | 
+2026-02-12 20:29:46 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_count.sql
+2026-02-12 20:33:13 | INFO | P05 | === RUN START ===
+2026-02-12 20:33:13 | INFO | P05 | project=P05 Pipeline Example (DuckDB)
+2026-02-12 20:33:13 | INFO | P05 | repo_dir=datafun-05-sql
+2026-02-12 20:33:13 | INFO | P05 | python=3.14.2
+2026-02-12 20:33:13 | INFO | P05 | os=Windows 10
+2026-02-12 20:33:13 | INFO | P05 | shell=powershell
+2026-02-12 20:33:13 | INFO | P05 | cwd=.
+2026-02-12 20:33:13 | INFO | P05 | github_actions=False
+2026-02-12 20:33:13 | INFO | P05 | START main()
+2026-02-12 20:33:13 | INFO | P05 | ROOT_DIR: C:\repos\datafun-05-sql
+2026-02-12 20:33:13 | INFO | P05 | DATA_DIR: C:\repos\datafun-05-sql\data\shelter
+2026-02-12 20:33:13 | INFO | P05 | SQL_DIR: C:\repos\datafun-05-sql\sql\duckdb
+2026-02-12 20:33:13 | INFO | P05 | DB_PATH: C:\repos\datafun-05-sql\artifacts\duckdb\shelter.duckdb
+2026-02-12 20:33:13 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 20:33:13 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 20:33:13 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 20:33:13 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 20:33:13 | INFO | P05 | 
+2026-02-12 20:33:13 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 20:33:13 | INFO | P05 | ====================================
+2026-02-12 20:33:13 | INFO | P05 | mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 20:33:13 | INFO | P05 | ====================================
+2026-02-12 20:33:13 | INFO | P05 | adoption_count
+2026-02-12 20:33:13 | INFO | P05 | 5
+2026-02-12 20:33:13 | INFO | P05 | 
+2026-02-12 20:33:13 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_count.sql
+2026-02-12 20:35:40 | INFO | P05 | === RUN START ===
+2026-02-12 20:35:40 | INFO | P05 | project=P05 Pipeline Example (DuckDB)
+2026-02-12 20:35:40 | INFO | P05 | repo_dir=datafun-05-sql
+2026-02-12 20:35:40 | INFO | P05 | python=3.14.2
+2026-02-12 20:35:41 | INFO | P05 | os=Windows 10
+2026-02-12 20:35:41 | INFO | P05 | shell=powershell
+2026-02-12 20:35:41 | INFO | P05 | cwd=.
+2026-02-12 20:35:41 | INFO | P05 | github_actions=False
+2026-02-12 20:35:41 | INFO | P05 | START main()
+2026-02-12 20:35:41 | INFO | P05 | ROOT_DIR: C:\repos\datafun-05-sql
+2026-02-12 20:35:41 | INFO | P05 | DATA_DIR: C:\repos\datafun-05-sql\data\shelter
+2026-02-12 20:35:41 | INFO | P05 | SQL_DIR: C:\repos\datafun-05-sql\sql\duckdb
+2026-02-12 20:35:41 | INFO | P05 | DB_PATH: C:\repos\datafun-05-sql\artifacts\duckdb\shelter.duckdb
+2026-02-12 20:35:41 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 20:35:41 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 20:35:41 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 20:35:41 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 20:35:41 | INFO | P05 | 
+2026-02-12 20:35:41 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 20:35:41 | INFO | P05 | ====================================
+2026-02-12 20:35:41 | INFO | P05 | mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 20:35:41 | INFO | P05 | ====================================
+2026-02-12 20:35:41 | INFO | P05 | adoption_count
+2026-02-12 20:35:41 | INFO | P05 | 5
+2026-02-12 20:35:41 | INFO | P05 | 
+2026-02-12 20:35:41 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_count.sql
+2026-02-12 20:35:41 | INFO | P05 | ====================================
+2026-02-12 20:35:41 | INFO | P05 | mrjsanders_shelter_query_adoption_count.sql
+2026-02-12 20:35:41 | INFO | P05 | ====================================
+2026-02-12 20:35:41 | INFO | P05 | adoption_count
+2026-02-12 20:35:41 | INFO | P05 | 5
+2026-02-12 20:35:41 | INFO | P05 | 
+2026-02-12 20:35:41 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_aggregate.sql
+2026-02-12 20:39:31 | INFO | P05 | === RUN START ===
+2026-02-12 20:39:31 | INFO | P05 | project=P05 Pipeline Example (DuckDB)
+2026-02-12 20:39:31 | INFO | P05 | repo_dir=datafun-05-sql
+2026-02-12 20:39:31 | INFO | P05 | python=3.14.2
+2026-02-12 20:39:31 | INFO | P05 | os=Windows 10
+2026-02-12 20:39:31 | INFO | P05 | shell=powershell
+2026-02-12 20:39:31 | INFO | P05 | cwd=.
+2026-02-12 20:39:31 | INFO | P05 | github_actions=False
+2026-02-12 20:39:31 | INFO | P05 | START main()
+2026-02-12 20:39:31 | INFO | P05 | ROOT_DIR: C:\repos\datafun-05-sql
+2026-02-12 20:39:31 | INFO | P05 | DATA_DIR: C:\repos\datafun-05-sql\data\shelter
+2026-02-12 20:39:31 | INFO | P05 | SQL_DIR: C:\repos\datafun-05-sql\sql\duckdb
+2026-02-12 20:39:31 | INFO | P05 | DB_PATH: C:\repos\datafun-05-sql\artifacts\duckdb\shelter.duckdb
+2026-02-12 20:39:31 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 20:39:31 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 20:39:31 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 20:39:31 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 20:39:31 | INFO | P05 | 
+2026-02-12 20:39:31 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 20:39:31 | INFO | P05 | ====================================
+2026-02-12 20:39:31 | INFO | P05 | mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 20:39:31 | INFO | P05 | ====================================
+2026-02-12 20:39:31 | INFO | P05 | adoption_count
+2026-02-12 20:39:31 | INFO | P05 | 5
+2026-02-12 20:39:31 | INFO | P05 | 
+2026-02-12 20:39:31 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_count.sql
+2026-02-12 20:39:31 | INFO | P05 | ====================================
+2026-02-12 20:39:31 | INFO | P05 | mrjsanders_shelter_query_adoption_count.sql
+2026-02-12 20:39:31 | INFO | P05 | ====================================
+2026-02-12 20:39:31 | INFO | P05 | adoption_count
+2026-02-12 20:39:31 | INFO | P05 | 5
+2026-02-12 20:39:31 | INFO | P05 | 
+2026-02-12 20:39:31 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_aggregate.sql
+2026-02-12 20:39:32 | INFO | P05 | ====================================
+2026-02-12 20:39:32 | INFO | P05 | mrjsanders_shelter_query_adoption_aggregate.sql
+2026-02-12 20:39:32 | INFO | P05 | ====================================
+2026-02-12 20:39:32 | INFO | P05 | adoption_count, total_capacity, avg_adoption_amount
+2026-02-12 20:39:32 | INFO | P05 | 5, 405.0, 81.0
+2026-02-12 20:39:32 | INFO | P05 | 
+2026-02-12 20:39:32 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_by_category.sql
+2026-02-12 20:45:11 | INFO | P05 | === RUN START ===
+2026-02-12 20:45:11 | INFO | P05 | project=P05 Pipeline Example (DuckDB)
+2026-02-12 20:45:11 | INFO | P05 | repo_dir=datafun-05-sql
+2026-02-12 20:45:11 | INFO | P05 | python=3.14.2
+2026-02-12 20:45:12 | INFO | P05 | os=Windows 10
+2026-02-12 20:45:12 | INFO | P05 | shell=powershell
+2026-02-12 20:45:12 | INFO | P05 | cwd=.
+2026-02-12 20:45:12 | INFO | P05 | github_actions=False
+2026-02-12 20:45:12 | INFO | P05 | START main()
+2026-02-12 20:45:12 | INFO | P05 | ROOT_DIR: C:\repos\datafun-05-sql
+2026-02-12 20:45:12 | INFO | P05 | DATA_DIR: C:\repos\datafun-05-sql\data\shelter
+2026-02-12 20:45:12 | INFO | P05 | SQL_DIR: C:\repos\datafun-05-sql\sql\duckdb
+2026-02-12 20:45:12 | INFO | P05 | DB_PATH: C:\repos\datafun-05-sql\artifacts\duckdb\shelter.duckdb
+2026-02-12 20:45:12 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 20:45:12 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 20:45:12 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 20:45:12 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 20:45:12 | INFO | P05 | 
+2026-02-12 20:45:12 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 20:45:12 | INFO | P05 | ====================================
+2026-02-12 20:45:12 | INFO | P05 | mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 20:45:12 | INFO | P05 | ====================================
+2026-02-12 20:45:12 | INFO | P05 | adoption_count
+2026-02-12 20:45:12 | INFO | P05 | 5
+2026-02-12 20:45:12 | INFO | P05 | 
+2026-02-12 20:45:12 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_count.sql
+2026-02-12 20:45:12 | INFO | P05 | ====================================
+2026-02-12 20:45:12 | INFO | P05 | mrjsanders_shelter_query_adoption_count.sql
+2026-02-12 20:45:12 | INFO | P05 | ====================================
+2026-02-12 20:45:12 | INFO | P05 | adoption_count
+2026-02-12 20:45:12 | INFO | P05 | 5
+2026-02-12 20:45:12 | INFO | P05 | 
+2026-02-12 20:45:12 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_aggregate.sql
+2026-02-12 20:45:12 | INFO | P05 | ====================================
+2026-02-12 20:45:12 | INFO | P05 | mrjsanders_shelter_query_adoption_aggregate.sql
+2026-02-12 20:45:12 | INFO | P05 | ====================================
+2026-02-12 20:45:12 | INFO | P05 | animal_type, adoption_count
+2026-02-12 20:45:12 | INFO | P05 | Dog, 3
+2026-02-12 20:45:12 | INFO | P05 | Cat, 2
+2026-02-12 20:45:12 | INFO | P05 | 
+2026-02-12 20:45:12 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_by_category.sql
+2026-02-12 20:50:52 | INFO | P05 | === RUN START ===
+2026-02-12 20:50:52 | INFO | P05 | project=P05 Pipeline Example (DuckDB)
+2026-02-12 20:50:52 | INFO | P05 | repo_dir=datafun-05-sql
+2026-02-12 20:50:52 | INFO | P05 | python=3.14.2
+2026-02-12 20:50:52 | INFO | P05 | os=Windows 10
+2026-02-12 20:50:52 | INFO | P05 | shell=powershell
+2026-02-12 20:50:52 | INFO | P05 | cwd=.
+2026-02-12 20:50:52 | INFO | P05 | github_actions=False
+2026-02-12 20:50:52 | INFO | P05 | START main()
+2026-02-12 20:50:52 | INFO | P05 | ROOT_DIR: C:\repos\datafun-05-sql
+2026-02-12 20:50:52 | INFO | P05 | DATA_DIR: C:\repos\datafun-05-sql\data\shelter
+2026-02-12 20:50:52 | INFO | P05 | SQL_DIR: C:\repos\datafun-05-sql\sql\duckdb
+2026-02-12 20:50:52 | INFO | P05 | DB_PATH: C:\repos\datafun-05-sql\artifacts\duckdb\shelter.duckdb
+2026-02-12 20:50:52 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 20:50:52 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 20:50:52 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 20:50:52 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 20:50:52 | INFO | P05 | 
+2026-02-12 20:50:52 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 20:50:52 | INFO | P05 | ====================================
+2026-02-12 20:50:52 | INFO | P05 | mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 20:50:52 | INFO | P05 | ====================================
+2026-02-12 20:50:52 | INFO | P05 | adoption_count
+2026-02-12 20:50:52 | INFO | P05 | 5
+2026-02-12 20:50:52 | INFO | P05 | 
+2026-02-12 20:50:52 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_count.sql
+2026-02-12 20:50:52 | INFO | P05 | ====================================
+2026-02-12 20:50:52 | INFO | P05 | mrjsanders_shelter_query_adoption_count.sql
+2026-02-12 20:50:52 | INFO | P05 | ====================================
+2026-02-12 20:50:52 | INFO | P05 | adoption_count
+2026-02-12 20:50:52 | INFO | P05 | 5
+2026-02-12 20:50:52 | INFO | P05 | 
+2026-02-12 20:50:52 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_aggregate.sql
+2026-02-12 20:50:52 | INFO | P05 | ====================================
+2026-02-12 20:50:52 | INFO | P05 | mrjsanders_shelter_query_adoption_aggregate.sql
+2026-02-12 20:50:52 | INFO | P05 | ====================================
+2026-02-12 20:50:52 | INFO | P05 | animal_type, adoption_count
+2026-02-12 20:50:52 | INFO | P05 | Dog, 3
+2026-02-12 20:50:52 | INFO | P05 | Cat, 2
+2026-02-12 20:50:52 | INFO | P05 | 
+2026-02-12 20:50:52 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_by_category.sql
+2026-02-12 21:00:46 | INFO | P05 | === RUN START ===
+2026-02-12 21:00:46 | INFO | P05 | project=P05 Pipeline Example (DuckDB)
+2026-02-12 21:00:46 | INFO | P05 | repo_dir=datafun-05-sql
+2026-02-12 21:00:46 | INFO | P05 | python=3.14.2
+2026-02-12 21:00:47 | INFO | P05 | os=Windows 10
+2026-02-12 21:00:47 | INFO | P05 | shell=powershell
+2026-02-12 21:00:47 | INFO | P05 | cwd=.
+2026-02-12 21:00:47 | INFO | P05 | github_actions=False
+2026-02-12 21:00:47 | INFO | P05 | START main()
+2026-02-12 21:00:47 | INFO | P05 | ROOT_DIR: C:\repos\datafun-05-sql
+2026-02-12 21:00:47 | INFO | P05 | DATA_DIR: C:\repos\datafun-05-sql\data\shelter
+2026-02-12 21:00:47 | INFO | P05 | SQL_DIR: C:\repos\datafun-05-sql\sql\duckdb
+2026-02-12 21:00:47 | INFO | P05 | DB_PATH: C:\repos\datafun-05-sql\artifacts\duckdb\shelter.duckdb
+2026-02-12 21:00:47 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 21:00:47 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 21:00:47 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 21:00:47 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 21:00:47 | INFO | P05 | 
+2026-02-12 21:00:47 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 21:00:47 | INFO | P05 | ====================================
+2026-02-12 21:00:47 | INFO | P05 | mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 21:00:47 | INFO | P05 | ====================================
+2026-02-12 21:00:47 | INFO | P05 | adoption_count
+2026-02-12 21:00:47 | INFO | P05 | 5
+2026-02-12 21:00:47 | INFO | P05 | 
+2026-02-12 21:00:47 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_count.sql
+2026-02-12 21:00:47 | INFO | P05 | ====================================
+2026-02-12 21:00:47 | INFO | P05 | mrjsanders_shelter_query_adoption_count.sql
+2026-02-12 21:00:47 | INFO | P05 | ====================================
+2026-02-12 21:00:47 | INFO | P05 | adoption_count
+2026-02-12 21:00:47 | INFO | P05 | 5
+2026-02-12 21:00:47 | INFO | P05 | 
+2026-02-12 21:00:47 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_aggregate.sql
+2026-02-12 21:00:47 | INFO | P05 | ====================================
+2026-02-12 21:00:47 | INFO | P05 | mrjsanders_shelter_query_adoption_aggregate.sql
+2026-02-12 21:00:47 | INFO | P05 | ====================================
+2026-02-12 21:00:47 | INFO | P05 | animal_type, adoption_count
+2026-02-12 21:00:47 | INFO | P05 | Dog, 3
+2026-02-12 21:00:47 | INFO | P05 | Cat, 2
+2026-02-12 21:00:47 | INFO | P05 | 
+2026-02-12 21:00:47 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_by_category.sql
+2026-02-12 21:14:23 | INFO | P05 | === RUN START ===
+2026-02-12 21:14:23 | INFO | P05 | project=P05 Pipeline Example (DuckDB)
+2026-02-12 21:14:23 | INFO | P05 | repo_dir=datafun-05-sql
+2026-02-12 21:14:23 | INFO | P05 | python=3.14.2
+2026-02-12 21:14:23 | INFO | P05 | os=Windows 10
+2026-02-12 21:14:23 | INFO | P05 | shell=powershell
+2026-02-12 21:14:23 | INFO | P05 | cwd=.
+2026-02-12 21:14:23 | INFO | P05 | github_actions=False
+2026-02-12 21:14:23 | INFO | P05 | START main()
+2026-02-12 21:14:23 | INFO | P05 | ROOT_DIR: C:\repos\datafun-05-sql
+2026-02-12 21:14:23 | INFO | P05 | DATA_DIR: C:\repos\datafun-05-sql\data\shelter
+2026-02-12 21:14:23 | INFO | P05 | SQL_DIR: C:\repos\datafun-05-sql\sql\duckdb
+2026-02-12 21:14:23 | INFO | P05 | DB_PATH: C:\repos\datafun-05-sql\artifacts\duckdb\shelter.duckdb
+2026-02-12 21:14:23 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 21:14:23 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 21:14:23 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 21:14:23 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 21:14:23 | INFO | P05 | 
+2026-02-12 21:14:23 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 21:14:23 | INFO | P05 | ====================================
+2026-02-12 21:14:23 | INFO | P05 | mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 21:14:23 | INFO | P05 | ====================================
+2026-02-12 21:14:23 | INFO | P05 | adoption_count
+2026-02-12 21:14:23 | INFO | P05 | 5
+2026-02-12 21:14:23 | INFO | P05 | 
+2026-02-12 21:14:23 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_count.sql
+2026-02-12 21:14:23 | INFO | P05 | ====================================
+2026-02-12 21:14:23 | INFO | P05 | mrjsanders_shelter_query_adoption_count.sql
+2026-02-12 21:14:23 | INFO | P05 | ====================================
+2026-02-12 21:14:23 | INFO | P05 | adoption_count
+2026-02-12 21:14:23 | INFO | P05 | 5
+2026-02-12 21:14:23 | INFO | P05 | 
+2026-02-12 21:14:23 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_aggregate.sql
+2026-02-12 21:14:23 | INFO | P05 | ====================================
+2026-02-12 21:14:23 | INFO | P05 | mrjsanders_shelter_query_adoption_aggregate.sql
+2026-02-12 21:14:23 | INFO | P05 | ====================================
+2026-02-12 21:14:23 | INFO | P05 | animal_type, adoption_count
+2026-02-12 21:14:23 | INFO | P05 | Dog, 3
+2026-02-12 21:14:23 | INFO | P05 | Cat, 2
+2026-02-12 21:14:23 | INFO | P05 | 
+2026-02-12 21:14:23 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_by_category.sql
+2026-02-12 21:21:15 | INFO | P05 | === RUN START ===
+2026-02-12 21:21:15 | INFO | P05 | project=P05 Pipeline Example (DuckDB)
+2026-02-12 21:21:15 | INFO | P05 | repo_dir=datafun-05-sql
+2026-02-12 21:21:15 | INFO | P05 | python=3.14.2
+2026-02-12 21:21:16 | INFO | P05 | os=Windows 10
+2026-02-12 21:21:16 | INFO | P05 | shell=powershell
+2026-02-12 21:21:16 | INFO | P05 | cwd=.
+2026-02-12 21:21:16 | INFO | P05 | github_actions=False
+2026-02-12 21:21:16 | INFO | P05 | START main()
+2026-02-12 21:21:16 | INFO | P05 | ROOT_DIR: C:\repos\datafun-05-sql
+2026-02-12 21:21:16 | INFO | P05 | DATA_DIR: C:\repos\datafun-05-sql\data\shelter
+2026-02-12 21:21:16 | INFO | P05 | SQL_DIR: C:\repos\datafun-05-sql\sql\duckdb
+2026-02-12 21:21:16 | INFO | P05 | DB_PATH: C:\repos\datafun-05-sql\artifacts\duckdb\shelter.duckdb
+2026-02-12 21:21:16 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 21:21:16 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 21:21:16 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 21:21:16 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 21:21:16 | INFO | P05 | 
+2026-02-12 21:21:16 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 21:21:16 | INFO | P05 | ====================================
+2026-02-12 21:21:16 | INFO | P05 | mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 21:21:16 | INFO | P05 | ====================================
+2026-02-12 21:21:16 | INFO | P05 | adoption_count
+2026-02-12 21:21:16 | INFO | P05 | 5
+2026-02-12 21:21:16 | INFO | P05 | 
+2026-02-12 21:21:16 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_count.sql
+2026-02-12 21:21:16 | INFO | P05 | ====================================
+2026-02-12 21:21:16 | INFO | P05 | mrjsanders_shelter_query_adoption_count.sql
+2026-02-12 21:21:16 | INFO | P05 | ====================================
+2026-02-12 21:21:16 | INFO | P05 | adoption_count
+2026-02-12 21:21:16 | INFO | P05 | 5
+2026-02-12 21:21:16 | INFO | P05 | 
+2026-02-12 21:21:16 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_aggregate.sql
+2026-02-12 21:21:16 | INFO | P05 | ====================================
+2026-02-12 21:21:16 | INFO | P05 | mrjsanders_shelter_query_adoption_aggregate.sql
+2026-02-12 21:21:16 | INFO | P05 | ====================================
+2026-02-12 21:21:16 | INFO | P05 | animal_type, adoption_count
+2026-02-12 21:21:16 | INFO | P05 | Dog, 3
+2026-02-12 21:21:16 | INFO | P05 | Cat, 2
+2026-02-12 21:21:16 | INFO | P05 | 
+2026-02-12 21:21:16 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_by_category.sql
+2026-02-12 21:21:16 | INFO | P05 | ====================================
+2026-02-12 21:21:16 | INFO | P05 | mrjsanders_shelter_query_adoption_by_category.sql
+2026-02-12 21:21:16 | INFO | P05 | ====================================
+2026-02-12 21:21:16 | INFO | P05 | animal_type, adoption_count
+2026-02-12 21:21:16 | INFO | P05 | Dog, 3
+2026-02-12 21:21:16 | INFO | P05 | Cat, 2
+2026-02-12 21:21:16 | INFO | P05 | 
+2026-02-12 21:21:16 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_kpi_revenue.sql
+2026-02-12 21:21:17 | INFO | P05 | ====================================
+2026-02-12 21:21:17 | INFO | P05 | mrjsanders_shelter_query_kpi_revenue.sql
+2026-02-12 21:21:17 | INFO | P05 | ====================================
+2026-02-12 21:21:17 | INFO | P05 | shelter_id, shelter_name, city, capacity, adoption_count
+2026-02-12 21:21:17 | INFO | P05 | H001, Pine Valley Shelter, Ely, 40, 2
+2026-02-12 21:21:17 | INFO | P05 | H002, Lake County Shelter, Duluth, 60, 2
+2026-02-12 21:21:17 | INFO | P05 | H003, South Ridge Shelter, Mankato, 35, 1
+2026-02-12 21:21:17 | INFO | P05 | END main()
+2026-02-12 21:39:25 | INFO | P05 | === RUN START ===
+2026-02-12 21:39:25 | INFO | P05 | project=P05 Pipeline Example (DuckDB)
+2026-02-12 21:39:25 | INFO | P05 | repo_dir=datafun-05-sql
+2026-02-12 21:39:25 | INFO | P05 | python=3.14.2
+2026-02-12 21:39:25 | INFO | P05 | os=Windows 10
+2026-02-12 21:39:25 | INFO | P05 | shell=powershell
+2026-02-12 21:39:25 | INFO | P05 | cwd=.
+2026-02-12 21:39:25 | INFO | P05 | github_actions=False
+2026-02-12 21:39:25 | INFO | P05 | START main()
+2026-02-12 21:39:25 | INFO | P05 | ROOT_DIR: C:\repos\datafun-05-sql
+2026-02-12 21:39:25 | INFO | P05 | DATA_DIR: C:\repos\datafun-05-sql\data\shelter
+2026-02-12 21:39:25 | INFO | P05 | SQL_DIR: C:\repos\datafun-05-sql\sql\duckdb
+2026-02-12 21:39:25 | INFO | P05 | DB_PATH: C:\repos\datafun-05-sql\artifacts\duckdb\shelter.duckdb
+2026-02-12 21:39:25 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 21:39:25 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-12 21:39:25 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 21:39:26 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-12 21:39:26 | INFO | P05 | 
+2026-02-12 21:39:26 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 21:39:26 | INFO | P05 | ====================================
+2026-02-12 21:39:26 | INFO | P05 | mrjsanders_shelter_query_shelter_count.sql
+2026-02-12 21:39:26 | INFO | P05 | ====================================
+2026-02-12 21:39:26 | INFO | P05 | adoption_count
+2026-02-12 21:39:26 | INFO | P05 | 5
+2026-02-12 21:39:26 | INFO | P05 | 
+2026-02-12 21:39:26 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_count.sql
+2026-02-12 21:39:26 | INFO | P05 | ====================================
+2026-02-12 21:39:26 | INFO | P05 | mrjsanders_shelter_query_adoption_count.sql
+2026-02-12 21:39:26 | INFO | P05 | ====================================
+2026-02-12 21:39:26 | INFO | P05 | adoption_count
+2026-02-12 21:39:26 | INFO | P05 | 5
+2026-02-12 21:39:26 | INFO | P05 | 
+2026-02-12 21:39:26 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_aggregate.sql
+2026-02-12 21:39:26 | INFO | P05 | ====================================
+2026-02-12 21:39:26 | INFO | P05 | mrjsanders_shelter_query_adoption_aggregate.sql
+2026-02-12 21:39:26 | INFO | P05 | ====================================
+2026-02-12 21:39:26 | INFO | P05 | animal_type, adoption_count
+2026-02-12 21:39:26 | INFO | P05 | Dog, 3
+2026-02-12 21:39:26 | INFO | P05 | Cat, 2
+2026-02-12 21:39:26 | INFO | P05 | 
+2026-02-12 21:39:26 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_by_category.sql
+2026-02-12 21:39:26 | INFO | P05 | ====================================
+2026-02-12 21:39:26 | INFO | P05 | mrjsanders_shelter_query_adoption_by_category.sql
+2026-02-12 21:39:26 | INFO | P05 | ====================================
+2026-02-12 21:39:26 | INFO | P05 | animal_type, adoption_count
+2026-02-12 21:39:26 | INFO | P05 | Dog, 3
+2026-02-12 21:39:26 | INFO | P05 | Cat, 2
+2026-02-12 21:39:26 | INFO | P05 | 
+2026-02-12 21:39:26 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_kpi_revenue.sql
+2026-02-12 21:39:26 | INFO | P05 | ====================================
+2026-02-12 21:39:26 | INFO | P05 | mrjsanders_shelter_query_kpi_revenue.sql
+2026-02-12 21:39:26 | INFO | P05 | ====================================
+2026-02-12 21:39:26 | INFO | P05 | shelter_id, shelter_name, city, capacity, adoption_count
+2026-02-12 21:39:26 | INFO | P05 | H001, Pine Valley Shelter, Ely, 40, 2
+2026-02-12 21:39:26 | INFO | P05 | H002, Lake County Shelter, Duluth, 60, 2
+2026-02-12 21:39:26 | INFO | P05 | H003, South Ridge Shelter, Mankato, 35, 1
+2026-02-12 21:39:26 | INFO | P05 | END main()
+2026-02-13 17:22:41 | INFO | P05 | === RUN START ===
+2026-02-13 17:22:41 | INFO | P05 | project=P05 Pipeline Example (DuckDB)
+2026-02-13 17:22:41 | INFO | P05 | repo_dir=datafun-05-sql
+2026-02-13 17:22:41 | INFO | P05 | python=3.14.2
+2026-02-13 17:22:41 | INFO | P05 | os=Windows 10
+2026-02-13 17:22:41 | INFO | P05 | shell=powershell
+2026-02-13 17:22:41 | INFO | P05 | cwd=.
+2026-02-13 17:22:41 | INFO | P05 | github_actions=False
+2026-02-13 17:22:41 | INFO | P05 | START main()
+2026-02-13 17:22:41 | INFO | P05 | ROOT_DIR: C:\repos\datafun-05-sql
+2026-02-13 17:22:41 | INFO | P05 | DATA_DIR: C:\repos\datafun-05-sql\data\shelter
+2026-02-13 17:22:41 | INFO | P05 | SQL_DIR: C:\repos\datafun-05-sql\sql\duckdb
+2026-02-13 17:22:41 | INFO | P05 | DB_PATH: C:\repos\datafun-05-sql\artifacts\duckdb\shelter.duckdb
+2026-02-13 17:22:42 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-13 17:22:42 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-13 17:22:42 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-13 17:22:43 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-13 17:22:43 | INFO | P05 | 
+2026-02-13 17:22:43 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_shelter_count.sql
+2026-02-13 17:22:44 | INFO | P05 | ====================================
+2026-02-13 17:22:44 | INFO | P05 | mrjsanders_shelter_query_shelter_count.sql
+2026-02-13 17:22:44 | INFO | P05 | ====================================
+2026-02-13 17:22:44 | INFO | P05 | adoption_count
+2026-02-13 17:22:44 | INFO | P05 | 5
+2026-02-13 17:22:44 | INFO | P05 | 
+2026-02-13 17:22:44 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_count.sql
+2026-02-13 17:22:44 | INFO | P05 | ====================================
+2026-02-13 17:22:44 | INFO | P05 | mrjsanders_shelter_query_adoption_count.sql
+2026-02-13 17:22:44 | INFO | P05 | ====================================
+2026-02-13 17:22:44 | INFO | P05 | adoption_count
+2026-02-13 17:22:44 | INFO | P05 | 5
+2026-02-13 17:22:44 | INFO | P05 | 
+2026-02-13 17:22:44 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_aggregate.sql
+2026-02-13 17:22:44 | INFO | P05 | ====================================
+2026-02-13 17:22:44 | INFO | P05 | mrjsanders_shelter_query_adoption_aggregate.sql
+2026-02-13 17:22:44 | INFO | P05 | ====================================
+2026-02-13 17:22:44 | INFO | P05 | animal_type, adoption_count
+2026-02-13 17:22:44 | INFO | P05 | Dog, 3
+2026-02-13 17:22:44 | INFO | P05 | Cat, 2
+2026-02-13 17:22:44 | INFO | P05 | 
+2026-02-13 17:22:44 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_by_category.sql
+2026-02-13 17:22:44 | INFO | P05 | ====================================
+2026-02-13 17:22:44 | INFO | P05 | mrjsanders_shelter_query_adoption_by_category.sql
+2026-02-13 17:22:44 | INFO | P05 | ====================================
+2026-02-13 17:22:44 | INFO | P05 | animal_type, adoption_count
+2026-02-13 17:22:44 | INFO | P05 | Dog, 3
+2026-02-13 17:22:44 | INFO | P05 | Cat, 2
+2026-02-13 17:22:44 | INFO | P05 | 
+2026-02-13 17:22:44 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_kpi_revenue.sql
+2026-02-13 17:22:44 | INFO | P05 | ====================================
+2026-02-13 17:22:44 | INFO | P05 | mrjsanders_shelter_query_kpi_revenue.sql
+2026-02-13 17:22:44 | INFO | P05 | ====================================
+2026-02-13 17:22:44 | INFO | P05 | shelter_id, shelter_name, city, capacity, adoption_count
+2026-02-13 17:22:44 | INFO | P05 | H001, Pine Valley Shelter, Ely, 40, 2
+2026-02-13 17:22:44 | INFO | P05 | H002, Lake County Shelter, Duluth, 60, 2
+2026-02-13 17:22:44 | INFO | P05 | H003, South Ridge Shelter, Mankato, 35, 1
+2026-02-13 17:22:45 | INFO | P05 | END main()
+2026-02-13 17:45:35 | INFO | P05 | === RUN START ===
+2026-02-13 17:45:35 | INFO | P05 | project=P05 Pipeline Example (DuckDB)
+2026-02-13 17:45:35 | INFO | P05 | repo_dir=datafun-05-sql
+2026-02-13 17:45:35 | INFO | P05 | python=3.14.2
+2026-02-13 17:45:35 | INFO | P05 | os=Windows 10
+2026-02-13 17:45:35 | INFO | P05 | shell=powershell
+2026-02-13 17:45:35 | INFO | P05 | cwd=.
+2026-02-13 17:45:35 | INFO | P05 | github_actions=False
+2026-02-13 17:45:35 | INFO | P05 | START main()
+2026-02-13 17:45:35 | INFO | P05 | ROOT_DIR: C:\repos\datafun-05-sql
+2026-02-13 17:45:35 | INFO | P05 | DATA_DIR: C:\repos\datafun-05-sql\data\shelter
+2026-02-13 17:45:35 | INFO | P05 | SQL_DIR: C:\repos\datafun-05-sql\sql\duckdb
+2026-02-13 17:45:35 | INFO | P05 | DB_PATH: C:\repos\datafun-05-sql\artifacts\duckdb\shelter.duckdb
+2026-02-13 17:45:35 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-13 17:45:35 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_clean.sql
+2026-02-13 17:45:35 | INFO | P05 | RUN SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-13 17:45:35 | INFO | P05 | DONE SQL script: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_bootstrap.sql
+2026-02-13 17:45:35 | INFO | P05 | 
+2026-02-13 17:45:35 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_shelter_count.sql
+2026-02-13 17:45:35 | INFO | P05 | ====================================
+2026-02-13 17:45:35 | INFO | P05 | mrjsanders_shelter_query_shelter_count.sql
+2026-02-13 17:45:35 | INFO | P05 | ====================================
+2026-02-13 17:45:35 | INFO | P05 | adoption_count
+2026-02-13 17:45:35 | INFO | P05 | 5
+2026-02-13 17:45:35 | INFO | P05 | 
+2026-02-13 17:45:35 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_count.sql
+2026-02-13 17:45:35 | INFO | P05 | ====================================
+2026-02-13 17:45:35 | INFO | P05 | mrjsanders_shelter_query_adoption_count.sql
+2026-02-13 17:45:35 | INFO | P05 | ====================================
+2026-02-13 17:45:35 | INFO | P05 | adoption_count
+2026-02-13 17:45:35 | INFO | P05 | 5
+2026-02-13 17:45:35 | INFO | P05 | 
+2026-02-13 17:45:35 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_aggregate.sql
+2026-02-13 17:45:35 | INFO | P05 | ====================================
+2026-02-13 17:45:35 | INFO | P05 | mrjsanders_shelter_query_adoption_aggregate.sql
+2026-02-13 17:45:35 | INFO | P05 | ====================================
+2026-02-13 17:45:35 | INFO | P05 | animal_type, adoption_count
+2026-02-13 17:45:35 | INFO | P05 | Dog, 3
+2026-02-13 17:45:35 | INFO | P05 | Cat, 2
+2026-02-13 17:45:35 | INFO | P05 | 
+2026-02-13 17:45:35 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_adoption_by_category.sql
+2026-02-13 17:45:35 | INFO | P05 | ====================================
+2026-02-13 17:45:35 | INFO | P05 | mrjsanders_shelter_query_adoption_by_category.sql
+2026-02-13 17:45:35 | INFO | P05 | ====================================
+2026-02-13 17:45:35 | INFO | P05 | animal_type, adoption_count
+2026-02-13 17:45:35 | INFO | P05 | Dog, 3
+2026-02-13 17:45:35 | INFO | P05 | Cat, 2
+2026-02-13 17:45:35 | INFO | P05 | 
+2026-02-13 17:45:35 | INFO | P05 | RUN SQL query: C:\repos\datafun-05-sql\sql\duckdb\mrjsanders_shelter_query_kpi_revenue.sql
+2026-02-13 17:45:36 | INFO | P05 | ====================================
+2026-02-13 17:45:36 | INFO | P05 | mrjsanders_shelter_query_kpi_revenue.sql
+2026-02-13 17:45:36 | INFO | P05 | ====================================
+2026-02-13 17:45:36 | INFO | P05 | shelter_id, shelter_name, city, capacity, adoption_count
+2026-02-13 17:45:36 | INFO | P05 | H001, Pine Valley Shelter, Ely, 40, 2
+2026-02-13 17:45:36 | INFO | P05 | H002, Lake County Shelter, Duluth, 60, 2
+2026-02-13 17:45:36 | INFO | P05 | H003, South Ridge Shelter, Mankato, 35, 1
+2026-02-13 17:45:36 | INFO | P05 | END main()

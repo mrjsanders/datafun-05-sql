@@ -64,24 +64,24 @@ BEGIN TRANSACTION;
 -- In our table, all the fields are required (NOT NULL).
 -- This means that every record must have a value for these fields.
 -- The primary key is store_id, which uniquely identifies each store.
-CREATE TABLE IF NOT EXISTS store (
+CREATE TABLE IF NOT EXISTS shelter (
   -- Every table must have a primary key that uniquely identifies each record.
-  store_id TEXT PRIMARY KEY,
-  store_name TEXT NOT NULL,
+  shelter_id TEXT PRIMARY KEY,
+  shelter_name TEXT NOT NULL,
   city TEXT NOT NULL,
-  region TEXT NOT NULL
+  capacity TEXT NOT NULL
 );
 -- Create the `sale` table using DuckDB SQL syntax and data types.
-CREATE TABLE IF NOT EXISTS sale (
+CREATE TABLE IF NOT EXISTS adoption (
   -- Every table must have a primary key that uniquely identifies each record.
-  sale_id TEXT PRIMARY KEY,
-  -- Foreign key that references the primary key in the store table. It cannot be NULL.
-  store_id TEXT NOT NULL,
+  adoption_id TEXT PRIMARY KEY,
+  -- Foreign key that references the primary key in the shelter table. It cannot be NULL.
+  shelter_id TEXT NOT NULL,
   -- All remaining fields are also required (NOT NULL).
-  product_category TEXT NOT NULL,
-  quantity INTEGER NOT NULL,
-  amount DOUBLE NOT NULL,
-  sale_date TEXT NOT NULL
+  animal_type TEXT NOT NULL,
+  outcome TEXT NOT NULL,
+  fee DOUBLE NOT NULL,
+  adoption_date TEXT NOT NULL
 );
 --
 --
@@ -98,13 +98,13 @@ CREATE TABLE IF NOT EXISTS sale (
 -- SQLITE ALTERNATIVE:
 -- If we used SQLite, we would load data using Python and pandas.
 -- Load the parent (independent) table first.
-COPY store
-FROM 'data/retail/store.csv'
+COPY shelter
+FROM 'data/shelter/shelter.csv'
 (HEADER, DELIMITER ',', QUOTE '"', ESCAPE '"');
 
 -- Load the child (dependent) table second.
-COPY sale
-FROM 'data/retail/sale.csv'
+COPY adoption
+FROM 'data/shelter/adoption.csv'
 (HEADER 1, DELIMITER ',', QUOTE '"', ESCAPE '"');
 
 --

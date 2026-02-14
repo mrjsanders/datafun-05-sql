@@ -1,8 +1,8 @@
--- sql/duckdb/mrjsanders_clean.sql
+-- sql/duckdb/mrjsanders_shelter_clean.sql
 -- ============================================================
 -- PURPOSE
 -- ============================================================
--- Completely removes retail tables from the DuckDB database (DuckDB).
+-- Completely removes shelter tables from the DuckDB database (DuckDB).
 -- This "clean" step is used to reset the database so we can rebuild it.
 -- Creating a multi-table schema from scratch is a common practice in database management,
 -- and we often need to remove existing tables before recreating them during development or testing.
@@ -11,17 +11,17 @@
 -- We always run all commands from the project root directory.
 --
 -- EXPECTED PROJECT PATHS (relative to repo root):
---   SQL:  sql/duckdb/mrjsanders_clean.sql
---   CSV:  data/retail/store.csv
---   CSV:  data/retail/sale.csv
---   DB:   artifacts/duckdb/retail.duckdb
+--   SQL:  sql/duckdb/mrjsanders_shelter_clean.sql
+--   CSV:  data/shelter/shelter.csv
+--   CSV:  data/shelter/adoption.csv
+--   DB:   artifacts/duckdb/shelter.duckdb
 --
 --
 -- ============================================================
 -- TOPIC DOMAINS + 1:M RELATIONSHIPS
 -- ============================================================
 -- OUR DOMAINS:
--- Each domain (e.g. retail) has two tables.
+-- Each domain (e.g. shelter) has two tables.
 -- They are related in a 1-to-many relationship (1:M).
 --
 -- GENERAL:
@@ -67,10 +67,10 @@ BEGIN TRANSACTION;
 -- - Drop sale first, then drop store.
 --
 -- Drop the dependent/child table (M) first.
-DROP TABLE IF EXISTS sale;
+DROP TABLE IF EXISTS adoption;
 
 -- Drop the independent/parent table (1) second.
-DROP TABLE IF EXISTS store;
+DROP TABLE IF EXISTS shelter;
 --
 --
 -- ============================================================

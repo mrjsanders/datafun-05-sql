@@ -1,6 +1,6 @@
 """case_duckdb_retail.py - Project script (example).
 
-Author: Denise Case
+Author: Jacob Sanders
 Date: 2026-02
 
 Purpose:
@@ -10,12 +10,12 @@ Purpose:
 
 Paths (relative to repo root):
    SQL:  sql/duckdb/*.sql
-   CSV:  data/retail/store.csv
-   CSV:  data/retail/sale.csv
-   DB:   artifacts/duckdb/retail.duckdb
+   CSV:  data/shelter/shelter.csv
+   CSV:  data/shelter/adoption.csv
+   DB:   artifacts/duckdb/shelter.duckdb
 
 OBS:
-  Don't edit this file - it should remain a working example.
+  This is my working file, the example (non-edited) version is case_duckdb_retail.py.
 """
 
 # === DECLARE IMPORTS ===
@@ -36,13 +36,13 @@ LOG: logging.Logger = get_logger("P05", level="DEBUG")
 
 ROOT_DIR: Final[Path] = Path.cwd()
 
-DATA_DIR: Final[Path] = ROOT_DIR / "data" / "retail"
+DATA_DIR: Final[Path] = ROOT_DIR / "data" / "shelter"
 SQL_DIR: Final[Path] = ROOT_DIR / "sql" / "duckdb"
 ARTIFACTS_DIR: Final[Path] = ROOT_DIR / "artifacts" / "duckdb"
-DB_PATH: Final[Path] = ARTIFACTS_DIR / "retail.duckdb"
+DB_PATH: Final[Path] = ARTIFACTS_DIR / "shelter.duckdb"
 
-STORE_CSV: Final[Path] = DATA_DIR / "store.csv"
-SALE_CSV: Final[Path] = DATA_DIR / "sale.csv"
+SHELTER_CSV: Final[Path] = DATA_DIR / "shelter.csv"
+ADOPTION_CSV: Final[Path] = DATA_DIR / "adoption.csv"
 
 # === DECLARE HELPER FUNCTION:  READ SQL FROM PATH ===
 
@@ -136,25 +136,27 @@ def main() -> None:
         # ----------------------------------------------------
         # STEP 1: CLEAN (optional, common practice during development)
         # ----------------------------------------------------
-        run_sql_script(con, SQL_DIR / "mrjsanders_clean.sql")
+        run_sql_script(con, SQL_DIR / "mrjsanders_shelter_clean.sql")
 
         # ----------------------------------------------------
         # STEP 2: BOOTSTRAP (create tables, load CSV data)
         # ----------------------------------------------------
-        run_sql_script(con, SQL_DIR / "mrjsanders_bootstrap.sql")
+        run_sql_script(con, SQL_DIR / "mrjsanders_shelter_bootstrap.sql")
 
         # ----------------------------------------------------
         # STEP 3: RUN BASIC QUERIES
         # ----------------------------------------------------
-        run_sql_query(con, SQL_DIR / "mrjsanders_query_store_count.sql")
-        run_sql_query(con, SQL_DIR / "mrjsanders_query_sales_count.sql")
-        run_sql_query(con, SQL_DIR / "mrjsanders_query_sales_aggregate.sql")
-        run_sql_query(con, SQL_DIR / "mrjsanders_query_sales_by_category.sql")
+        run_sql_query(con, SQL_DIR / "mrjsanders_shelter_query_shelter_count.sql")
+        run_sql_query(con, SQL_DIR / "mrjsanders_shelter_query_adoption_count.sql")
+        run_sql_query(con, SQL_DIR / "mrjsanders_shelter_query_adoption_aggregate.sql")
+        run_sql_query(
+            con, SQL_DIR / "mrjsanders_shelter_query_adoption_by_category.sql"
+        )
 
         # ----------------------------------------------------
         # STEP 4: RUN KPI QUERY (ACTION-DRIVEN)
         # ----------------------------------------------------
-        run_sql_query(con, SQL_DIR / "mrjsanders_query_kpi_revenue.sql")
+        run_sql_query(con, SQL_DIR / "mrjsanders_shelter_query_kpi_revenue.sql")
 
     finally:
         # Regardless of success or failure, always close the connection

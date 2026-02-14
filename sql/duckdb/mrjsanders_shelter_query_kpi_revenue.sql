@@ -81,19 +81,17 @@
 -- - ORDER results so we can quickly see top stores
 --
 SELECT
-  s.store_id,
-  s.store_name,
-  s.city,
-  s.region,
-  COUNT(sa.sale_id) AS sale_count,
-  ROUND(SUM(sa.amount), 2) AS total_revenue,
-  ROUND(AVG(sa.amount), 2) AS avg_sale_amount
-FROM store AS s
-JOIN sale AS sa
-  ON sa.store_id = s.store_id
+  sh.shelter_id,
+  sh.shelter_name,
+  sh.city,
+  sh.capacity,
+  COUNT(ad.adoption_id) AS adoption_count
+FROM shelter AS sh
+LEFT JOIN adoption AS ad
+  ON ad.shelter_id = sh.shelter_id
 GROUP BY
-  s.store_id,
-  s.store_name,
-  s.city,
-  s.region
-ORDER BY total_revenue DESC;
+  sh.shelter_id,
+  sh.shelter_name,
+  sh.city,
+  sh.capacity
+ORDER BY adoption_count DESC;
